@@ -257,10 +257,10 @@ deps.modmenu = "21.0.0"
 deps.wthit = "21.0.0"
 deps.badpackets = "0.12.3"
 
-[fabric."26.4"]
-deps.minecraft = "26.4"
-deps.fabric-api = "0.169.2+26.4"
-deps.modmenu = "22.0.0-rc.1"
+[fabric."26.4.1"]
+deps.minecraft = "26.4.1"
+deps.fabric-api = "0.170.0+26.4.1"
+deps.modmenu = "22.0.0-rc.2"
 deps.wthit = "22.1.0"
 deps.badpackets = "0.13.0"
 
@@ -296,8 +296,8 @@ deps.neoforge = "26.3.0.76"
 deps.wthit = "21.0.0"
 deps.badpackets = "0.12.3"
 
-[neoforge."26.4"]
-deps.minecraft = "26.4"
-deps.neoforge = "26.4.0.0-beta"
+[neoforge."26.4.1"]
+deps.minecraft = "26.4.1"
+deps.neoforge = "26.4.1.0-beta"
 # deps.wthit = "22.1.0"
 # deps.badpackets = "0.13.0"
