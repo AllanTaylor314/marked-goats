@@ -28,13 +28,6 @@ stonecutter parameters {
 	swaps["minecraft"] = "\"${current.version}\";"
 	constants["release"] = findProperty("mod.id") != "modtemplate"
 	constants["wthit_plugin"] = findProperty("$loader.$version.deps.wthit") != null
-	val wthitVersion = findProperty("$loader.$version.deps.wthit") as? String
-	val wthitMajor = wthitVersion
-		?.substringBefore('-')
-		?.substringBefore('+')
-		?.split('.')
-		?.firstOrNull()
-		?.toIntOrNull()
-	constants["wthit_plugin_legacy"] = (wthitMajor != null && wthitMajor < 10)
+	constants["wthit_plugin_legacy"] = findProperty("$loader.$version.deps.wthit-legacy-api") != null
 	constants["gametest"] = findProperty("$loader.$version.deps.gametest") != null
 }
