@@ -285,6 +285,8 @@ publish.additionalVersions = ["1.21.6"]
 deps.minecraft = "26.1"
 deps.minecraft-range = ">=26.1"
 deps.neoforge = "26.1.0.19-beta"
+deps.wthit = "19.0.1"
+deps.badpackets = "0.12.1"
 publish.additionalVersions = ["26.1", "26.1.1", "26.1.2", "26.2", "26.3", "26.4", "26.4.1"]
 
 [neoforge."26.2"]
