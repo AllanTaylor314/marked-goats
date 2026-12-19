@@ -19,11 +19,13 @@ platform {
 		required("minecraft") {
 			fabricLikeVersionRange = if (project.hasProperty("deps.minecraft-range")) prop("deps.minecraft-range") else prop("deps.minecraft")
 		}
+		/* Fabric API is only used by WTHIT, BadPackets, and Gametest - all optional.
 		required("fabric-api") {
 			if (project.hasProperty("deps.fabric-api-id")) modid.set(prop("deps.fabric-api-id"))
 			slug("fabric-api")
 			fabricLikeVersionRange = ">=${prop("deps.fabric-api")}"
 		}
+		 */
 		required("fabricloader") {
 			fabricLikeVersionRange = ">=${prop("deps.fabric-loader")}"
 		}
