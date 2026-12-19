@@ -234,14 +234,14 @@ deps.modmenu = "17.0.0"
 deps.wthit = "18.2.2"
 deps.badpackets = "0.11.2"
 
-[fabric."26.1.2"]
-deps.minecraft = "26.1.2"
-deps.minecraft-range = ">=26.1 <26.2"
-deps.fabric-api = "0.146.1+26.1.2"
+[fabric."26.1"]
+deps.minecraft = "26.1"
+deps.minecraft-range = ">=26.1"
+deps.fabric-api = "0.144.0+26.1"
 deps.modmenu = "18.0.0-alpha.8"
-deps.wthit = "19.0.1"
-deps.badpackets = "0.12.2"
-publish.additionalVersions = ["26.1.1", "26.1"]
+deps.wthit = "19.0.0"
+deps.badpackets = "0.12.1"
+publish.additionalVersions = ["26.1", "26.1.1", "26.1.2", "26.2", "26.3", "26.4", "26.4.1"]
 
 [fabric."26.2"]
 deps.minecraft = "26.2"
@@ -281,10 +281,11 @@ deps.minecraft = "1.21.7"
 deps.neoforge = "21.7.1-beta"
 publish.additionalVersions = ["1.21.6"]
 
-[neoforge."26.1.2"]
-deps.minecraft = "26.1.2"
-deps.neoforge = "26.1.2.29-beta"
-publish.additionalVersions = ["26.1.1", "26.1"]
+[neoforge."26.1"]
+deps.minecraft = "26.1"
+deps.minecraft-range = ">=26.1"
+deps.neoforge = "26.1.0.29-beta"
+publish.additionalVersions = ["26.1", "26.1.1", "26.1.2", "26.2", "26.3", "26.4", "26.4.1"]
 
 [neoforge."26.2"]
 deps.minecraft = "26.2"
